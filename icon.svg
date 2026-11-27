@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Figure data extractor">
+  <rect width="64" height="64" rx="14" fill="#0f2b46"/>
+  <!-- plot frame -->
+  <path d="M14 12 V46 H52" fill="none" stroke="#8fb8dd" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- bars -->
+  <rect x="20" y="30" width="6" height="16" rx="1.2" fill="#4c9be8"/>
+  <rect x="30" y="22" width="6" height="24" rx="1.2" fill="#7ec4a0"/>
+  <rect x="40" y="34" width="6" height="12" rx="1.2" fill="#e8a15a"/>
+  <!-- error cap on middle bar -->
+  <path d="M27 18 H39" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M33 18 V22" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <!-- extraction arrow -->
+  <path d="M48 20 L56 20 M53 17 L56 20 L53 23" fill="none" stroke="#f2d06b" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

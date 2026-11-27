@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Figure data extractor",
+    "description": "Pull numbers out of figure images. Detects the plot frame, axis ticks, colour series, bars and error-bar caps automatically, converts pixels to values with a two-point calibration, and exports CSV. Works offline on PNG and JPEG.",
+    "detail": "docs/DETAIL.md"
+  }
+}

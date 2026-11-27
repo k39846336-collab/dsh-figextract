@@ -1,0 +1,63 @@
+{
+  "name": "@dakougui/dsh-figextract",
+  "version": "0.2.0",
+  "description": "Extract numeric data from figure images (bar charts, points, error bars) with automatic axis calibration and enhanced recognition.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "figure",
+    "digitizer",
+    "meta-analysis",
+    "data-extraction"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "jpeg-js": "^0.4.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dakougui/dsh-figextract.git"
+  },
+  "homepage": "https://github.com/dakougui/dsh-figextract#readme",
+  "bugs": {
+    "url": "https://github.com/dakougui/dsh-figextract/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
