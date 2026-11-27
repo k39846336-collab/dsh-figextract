@@ -51,11 +51,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dakougui/dsh-figextract.git"
+    "url": "git+https://github.com/k39846336-collab/dsh-figextract.git"
   },
-  "homepage": "https://github.com/dakougui/dsh-figextract#readme",
+  "homepage": "https://github.com/k39846336-collab/dsh-figextract#readme",
   "bugs": {
-    "url": "https://github.com/dakougui/dsh-figextract/issues"
+    "url": "https://github.com/k39846336-collab/dsh-figextract/issues"
   },
   "publishConfig": {
     "access": "public"

@@ -6,7 +6,7 @@
 > 「没有 npm 包也一样：条目照常工作，只是没有下载量数字。」
 > 所以本项目的上架路径是 **GitHub 起步**；npm 只在你想让市场显示下载量时才需要。
 
-本文记录 `@dakougui/dsh-figextract` 的发布路径。所有要求均来自
+本文记录 `@k39846336-collab/dsh-figextract` 的发布路径。所有要求均来自
 `awesome-dsh-plugin/awesome-dsh-plugin` 仓库的 `contributing.md`（2026-11-27 实读），
 不是推测。
 
@@ -22,19 +22,19 @@ npm publish --access public
 
 当前 `package.json` 已配好：
 
-- `name`: `@dakougui/dsh-figextract`
+- `name`: `@k39846336-collab/dsh-figextract`
 - `publishConfig.access`: `public`（scope 包默认私有，必须显式声明）
 - `files`: 只发 runtime 与文档，不含 `test/`、`node_modules`
 - `dsh.bundle.patch`: 指向 `cordis.patch.yml`（这是能被 `dsh plugin add` 安装的必要条件）
 
-包名查重结果（2026-11-27）：`@dakougui/dsh-figextract` 在 npm 上未被占用。
+包名查重结果（2026-11-27）：`@k39846336-collab/dsh-figextract` 在 npm 上未被占用。
 
 ## 二、GitHub 仓库准备
 
 市场条目按**仓库**收录，所以需要建仓库：
 
 ```
-https://github.com/dakougui/dsh-figextract
+https://github.com/k39846336-collab/dsh-figextract
 ```
 
 必须满足（缺一即被 CI 拒）：
@@ -54,13 +54,13 @@ https://github.com/dakougui/dsh-figextract
 正确路径：向 `awesome-dsh-plugin/awesome-dsh-plugin` 提 PR，**新增一个文件**
 （不是改 README，README 是脚本生成的）：
 
-路径：`data/plugins/dakougui__dsh-figextract.yml`
+路径：`data/plugins/k39846336-collab__dsh-figextract.yml`
 
 内容：
 
 ```yaml
-url: https://github.com/dakougui/dsh-figextract
-name: dakougui/dsh-figextract
+url: https://github.com/k39846336-collab/dsh-figextract
+name: k39846336-collab/dsh-figextract
 category: tools
 description:
   en: Extracts plotted values from PNG and JPEG figures by detecting axis ticks, colour series, bars and error-bar caps, then calibrating pixels to numbers.
@@ -110,12 +110,12 @@ CI 通过后，站点与 `dsh-market` 会自动收录，**通常一天内生效*
 
 - [ ] `npm login` 并确认拥有 `@dakougui` scope
 - [ ] `npm publish --access public`
-- [ ] 建 GitHub 仓库 `dakougui/dsh-figextract`，push 代码
+- [ ] 建 GitHub 仓库 `k39846336-collab/dsh-figextract`，push 代码
 - [ ] 加 `dsh-plugin` topic
 - [ ] 打 `v0.1.0` tag，附 Release 说明（内容取自 CHANGELOG）
 - [ ] **等仓库满 1 天**
-- [ ] Fork `awesome-dsh-plugin/awesome-dsh-plugin`，新增 `data/plugins/dakougui__dsh-figextract.yml`
-- [ ] 提 PR，标题写清「Add dakougui/dsh-figextract」
+- [ ] Fork `awesome-dsh-plugin/awesome-dsh-plugin`，新增 `data/plugins/k39846336-collab__dsh-figextract.yml`
+- [ ] 提 PR，标题写清「Add k39846336-collab/dsh-figextract」
 - [ ] 等 CI 绿 → 维护者 review → 合并 → 一天内出现在市场
 - [ ] 合并后把 badge 加到 README：
       `[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)`
