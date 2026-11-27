@@ -413,6 +413,7 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots'],
       apply(ctx) {
+        // 固定在设置页：插件详情页 + 插件列表条目
         ctx.slots.inject('plugins.bundle.config', function* () {
           yield ctx.slots.register(
             { name: 'plugins.bundle.config', key: PACKAGE_NAME, order: 10 },
@@ -425,6 +426,23 @@ window.__ModuleLoader__.load({
             Panel,
           )
         })
+
+        // 侧边栏标签页：better-sidebar 是可选依赖。
+        // 装了就用 ctx.betterSidebar.registerTab 挂一个常驻标签，
+        // 没装则静默跳过，设置页里的面板照常可用。
+        try {
+          if (typeof ctx.inject === 'function') {
+            ctx.inject(['betterSidebar'], (sub) => {
+              sub.effect(() => sub.betterSidebar.registerTab({
+                id: 'figextract:panel',
+                title: '图数据提取',
+                component: Panel,
+              }))
+            })
+          }
+        } catch (err) {
+          console.warn('[figextract] sidebar tab not registered:', err && err.message)
+        }
       },
     }
   },

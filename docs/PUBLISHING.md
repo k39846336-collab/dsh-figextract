@@ -1,5 +1,11 @@
 # 上架与分发指南
 
+> **重要：npm 不是必需的。**
+> `awesome-dsh-plugin/contributing.md` 原文（2026-11-27 实读）：
+> 「把插件发布到 npm，可以让市场展示并按下载量排序。这与收录无关——**发不发布都不影响收录**，插件照样能从 GitHub 安装。」
+> 「没有 npm 包也一样：条目照常工作，只是没有下载量数字。」
+> 所以本项目的上架路径是 **GitHub 起步**；npm 只在你想让市场显示下载量时才需要。
+
 本文记录 `@dakougui/dsh-figextract` 的发布路径。所有要求均来自
 `awesome-dsh-plugin/awesome-dsh-plugin` 仓库的 `contributing.md`（2026-11-27 实读），
 不是推测。

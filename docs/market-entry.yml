@@ -1,4 +1,4 @@
-﻿# 提交到 awesome-dsh-plugin 的唯一文件
+# 提交到 awesome-dsh-plugin 的唯一文件
 # 目标路径：data/plugins/dakougui__dsh-figextract.yml
 # 提 PR 时只新增这一个文件，不要改 README（README 由脚本生成）
 url: https://github.com/dakougui/dsh-figextract
@@ -7,3 +7,5 @@ category: tools
 description:
   en: Extracts plotted values from PNG and JPEG figures by detecting axis ticks, colour series, bars and error-bar caps, then calibrating pixel positions to numbers.
   zh: 从 PNG/JPEG 插图里提取数值：自动识别坐标轴刻度、彩色系列、柱体与误差棒帽，再把像素位置标定为数字。
+# 可选：预构建包挂到 GitHub Release 后启用这一行，商店会优先用它而不是从源码构建
+# tarball: https://github.com/dakougui/dsh-figextract/releases/download/v0.2.0/dakougui-dsh-figextract-0.2.0.tgz
